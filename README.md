@@ -24,26 +24,10 @@ I work closely with designers, product managers, and backend engineers to ship r
 **Tooling:** Vite, Git, CI/CD, Vercel  
 **Backend (working knowledge):** Node.js, Express  
 
-## Featured Projects
-### 🎬 KinoBase
-Full-stack React & TypeScript application with real-time API integration and authentication.  
-- Personalised user features and dynamic data handling  
-- Achieved **90+ Lighthouse performance score**  
-- Deployed via **CI/CD pipeline**
-
-### ⭐ Favorestik
-End-to-end CRUD web application focused on usability and responsiveness.  
-- Authentication, search, filtering, and ratings  
-- Fully responsive, accessible UI  
-- Clean, maintainable component structure
-
 ## Currently
 - Deepening expertise in **Next.js performance patterns**  
 - Refining **scalable component architectures**  
 - Improving accessibility and UX consistency across projects  
-
-## GitHub Stats (optional)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ramiskaramatov&show_icons=true&hide_title=true&hide_border=true)
 
 ## Contact
 - GitHub: https://github.com/ramiskaramatov  
