@@ -95,9 +95,10 @@ Store.
 
   **Mobile**                          Capacitor
 
-  **Design & delivery**               Figma, WCAG accessibility,
+  **Design & delivery**               Figma, WCAG accessibility
                                       component architecture,
                                       Agile/Scrum, i18next
+                                      
   -----------------------------------------------------------------------
 
 ## Connect
